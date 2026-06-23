@@ -1,6 +1,5 @@
 def monotonize(orig_string):
 	import unicodedata
-	index = 0 # sets index to keep track of where we are when iterating through the string.
 	new_string = "" # initializes the monotonized string that will be constructed and returned.
 	
 	# alpha:
@@ -55,88 +54,87 @@ def monotonize(orig_string):
 
 	for letter in string:
 		#alpha:
-		if string[index] in alpha_cap_accent:
+		if letter in alpha_cap_accent:
 			new_string += "Ά"
-		elif string[index] in alpha_lower_accent:
+		elif letter in alpha_lower_accent:
 			new_string += "ά"
-		elif string[index] in alpha_cap:
+		elif letter in alpha_cap:
 			new_string += "Α"
-		elif string[index] in alpha:
+		elif letter in alpha:
 			new_string += "α"
 
 		#epsilon:
-		elif string[index] in epsilon_cap_accent:
+		elif letter in epsilon_cap_accent:
 			new_string += "Έ"
-		elif string[index] in epsilon_lower_accent:
+		elif letter in epsilon_lower_accent:
 			new_string += "έ"
-		elif string[index] in epsilon_cap:
+		elif letter in epsilon_cap:
 			new_string += "Ε"
-		elif string[index] in epsilon:
+		elif letter in epsilon:
 			new_string += "ε"
 
 		#eta:
-		elif string[index] in eta_cap_accent:
+		elif letter in eta_cap_accent:
 			new_string += "Ή"
-		elif string[index] in eta_lower_accent:
+		elif letter in eta_lower_accent:
 			new_string += "ή"
-		elif string[index] in eta_cap:
+		elif letter in eta_cap:
 			new_string += "Η"
-		elif string[index] in eta:
+		elif letter in eta:
 			new_string += "η"
 
 		#iota:
-		elif string[index] in iota_cap_accent:
+		elif letter in iota_cap_accent:
 			new_string += "Ί"
-		elif string[index] in iota_lower_accent:
+		elif letter in iota_lower_accent:
 			new_string += "ί"
-		elif string[index] in iota_cap:
+		elif letter in iota_cap:
 			new_string += "Ι"
-		elif string[index] in iota:
+		elif letter in iota:
 			new_string += "ι"
-		elif string[index] in iota_accent_diaresis:
+		elif letter in iota_accent_diaresis:
 			new_string += "ΐ"
 
 		#omikron:
-		elif string[index] in omikron_cap_accent:
+		elif letter in omikron_cap_accent:
 			new_string += "Ό"
-		elif string[index] in omikron_lower_accent:
+		elif letter in omikron_lower_accent:
 			new_string += "ό"
-		elif string[index] in omikron_cap:
+		elif letter in omikron_cap:
 			new_string += "Ο"
-		elif string[index] in omikron:
+		elif letter in omikron:
 			new_string += "ο"
 
 		#ypsilon:
-		elif string[index] in ypsilon_cap_accent:
+		elif letter in ypsilon_cap_accent:
 			new_string += "Ύ"
-		elif string[index] in ypsilon_lower_accent:
+		elif letter in ypsilon_lower_accent:
 			new_string += "ύ"
-		elif string[index] in ypsilon_cap:
+		elif letter in ypsilon_cap:
 			new_string += "Υ"
-		elif string[index] in ypsilon:
+		elif letter in ypsilon:
 			new_string += "υ"
-		elif string[index] in ypsilon_accent_diaresis:
+		elif letter in ypsilon_accent_diaresis:
 			new_string += "ΰ"
 
 		#omega:
-		elif string[index] in omega_cap_accent:
+		elif letter in omega_cap_accent:
 			new_string += "Ώ"
-		elif string[index] in omega_lower_accent:
+		elif letter in omega_lower_accent:
 			new_string += "ώ"
-		elif string[index] in omega_cap:
+		elif letter in omega_cap:
 			new_string += "Ω"
-		elif string[index] in omega:
+		elif letter in omega:
 			new_string += "ω"
 
 		#rho:
-		elif string[index] in rho_cap:
+		elif letter in rho_cap:
 			new_string += "Ρ"
-		elif string[index] in rho:
+		elif letter in rho:
 			new_string += "ρ"
 
 		else:
-			new_string += string[index]
-		index += 1 # advances the index to the next letter in the string
+			new_string += letter
 	return new_string
 
 # test run:
